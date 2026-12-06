@@ -99,7 +99,6 @@ have extensions (.fq or .fastq - gzipped or not gzipped is fine).
 # Pre-process your reads
 nextflow run module_0_readprocess.nf \
 -c ./bin/module_0_slurm.config \
---working_dir ./samwise-main \
 --slurm_account ChargeAccountID (or User Account ID) \
 --max_parallel_fastqc 10 \
 --working_dir ./samwise-main \
@@ -111,7 +110,6 @@ nextflow run module_0_readprocess.nf \
 # Trim your reads
 nextflow run module_1_readtrimming.nf \
 -c ./bin/module_1_slurm.config \
---working_dir ./samwise-main \
 --slurm_account ChargeAccountID (or User Account ID) \
 --max_parallel_trimming 10 \
 --working_dir ./samwise-main \
