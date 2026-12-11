@@ -2,7 +2,7 @@
 
 # Welcome to SAMWISE!
 
-SAMWISE is a semi-automated, end-to-end metagenomic read processing program. Here is a quick conceptual rundown of what this software can enable you to do via Nextflow DSL2 workflows.
+SAMWISE is a semi-automated, end-to-end metagenomic read processing program. Here is a quick conceptual rundown of what this software can enable you to do via Nextflow DSL2 workflows. If you find SAMWISE useful, please cite the official manuscript: https://journals.asm.org/doi/10.1128/mra.01102-26
 
 ## Documentation
 
