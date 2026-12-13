@@ -80,7 +80,7 @@ params.tool_env_dir = null
 /*
 * geNomad and CheckV databases.
 */
-params.install_databases = false
+params.install_databases = true
 params.mvp_database_dir = null
 params.genomad_db_path = null
 params.checkv_db_path = null
