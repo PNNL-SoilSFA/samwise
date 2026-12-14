@@ -96,7 +96,7 @@ params.skip_check_errors = false
 /*
 * MVP Module 01 options.
 */
-params.min_seq_size = 0
+params.min_seq_size = 10000
 params.genomad_relaxed = false
 params.genomad_conservative = false
 params.skip_modify_headers = false
